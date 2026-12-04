@@ -27,19 +27,19 @@ $xiuxian-item-art 山门，背景，卡通像素，3品
 
 ## 图样示例
 
-每行一种风格，每列一种素材；点击缩略图看单张。洞府的低对比石台给 UI 留位置，Buff 缩小后仍能认出动作。外部参考图只用于提炼画法，不随仓库分发。
+每行一种风格，每列一种素材；点击缩略图看单张。洞府的低对比石台给 UI 留位置，引气用向掌心收拢的灵气表现状态；炼丹按钮用丹炉符号、亮边和底部厚度表现可点击，而不是空底板。外部参考图只用于提炼画法，不随仓库分发。
 
 **手绘**
 
-| 物品 · 凝露草 | 状态 · 锻体增益 | 按钮 · 炼丹 | 背景 · 洞府 |
+| 物品 · 凝露草 | 状态 · 引气 | 图标按钮 · 炼丹 | 背景 · 洞府 |
 | --- | --- | --- | --- |
-| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="112" alt="手绘 物品 · 凝露草"></a> | <a href="docs/images/status/training-strength.png"><img src="docs/images/status/training-strength.png" width="112" alt="手绘 状态 · 锻体增益"></a> | <a href="docs/images/style/hand-painted-button.png"><img src="docs/images/style/hand-painted-button.png" width="112" alt="手绘 按钮 · 炼丹"></a> | <a href="docs/images/style/hand-painted-background.png"><img src="docs/images/style/hand-painted-background.png" width="112" alt="手绘 背景 · 洞府"></a> |
+| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="112" alt="手绘 物品 · 凝露草"></a> | <a href="docs/images/style/hand-qi-induction.png"><img src="docs/images/style/hand-qi-induction.png" width="112" alt="手绘 状态 · 引气"></a> | <a href="docs/images/style/hand-alchemy-button.png"><img src="docs/images/style/hand-alchemy-button.png" width="112" alt="手绘 图标按钮 · 炼丹"></a> | <a href="docs/images/style/hand-painted-background.png"><img src="docs/images/style/hand-painted-background.png" width="112" alt="手绘 背景 · 洞府"></a> |
 
 **卡通像素**
 
-| 物品 · 凝露草 | 状态 · 锻体增益 | 按钮 · 炼丹 | 背景 · 洞府 |
+| 物品 · 凝露草 | 状态 · 引气 | 图标按钮 · 炼丹 | 背景 · 洞府 |
 | --- | --- | --- | --- |
-| <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="112" alt="像素 物品 · 凝露草"></a> | <a href="docs/images/style/pixel-buff-training.png"><img src="docs/images/style/pixel-buff-training.png" width="112" alt="像素 状态 · 锻体增益"></a> | <a href="docs/images/style/pixel-button.png"><img src="docs/images/style/pixel-button.png" width="112" alt="像素 按钮 · 炼丹"></a> | <a href="docs/images/style/pixel-cave-ui-safe.png"><img src="docs/images/style/pixel-cave-ui-safe.png" width="112" alt="像素 背景 · 洞府"></a> |
+| <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="112" alt="像素 物品 · 凝露草"></a> | <a href="docs/images/style/pixel-qi-induction.png"><img src="docs/images/style/pixel-qi-induction.png" width="112" alt="像素 状态 · 引气"></a> | <a href="docs/images/style/pixel-alchemy-button.png"><img src="docs/images/style/pixel-alchemy-button.png" width="112" alt="像素 图标按钮 · 炼丹"></a> | <a href="docs/images/style/pixel-cave-ui-safe.png"><img src="docs/images/style/pixel-cave-ui-safe.png" width="112" alt="像素 背景 · 洞府"></a> |
 
 表里的状态图是正向增益（Buff）。想看减益，可看[封脉的手绘／像素对照](xiuxian-item-art/references/status-icons.md#增益与减益对照)。这些是画风预览，不代表所有图都可直接用作游戏交付件。原有的四张透明图标和六张状态图也保留在 [示例素材目录](docs/images)。
 
