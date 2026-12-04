@@ -6,21 +6,33 @@
 
 ## 图样示例
 
-同一套「青玉洞府」素材，用手绘和像素分别呈现。两种风格共用墨蓝、青玉和暖金，点击小图看大图。
+下面展示的是独立 PNG，不是概念原画。点图打开原文件：物品和技能用透明底；状态图可用满幅色底；方形按钮保留按钮面；背景是独立的 16:9 场景图。
 
 **手绘**
 
 | 物品 · 凝元丹 | 增益 · 引气 | 按钮 · 炼丹 | 背景 · 洞府 |
 | --- | --- | --- | --- |
-| <a href="docs/images/showcase/hand-pill.webp"><img src="docs/images/showcase/hand-pill.webp" width="150" alt="手绘：物品 · 凝元丹"></a> | <a href="docs/images/showcase/hand-qi.webp"><img src="docs/images/showcase/hand-qi.webp" width="150" alt="手绘：增益 · 引气"></a> | <a href="docs/images/showcase/hand-button.webp"><img src="docs/images/showcase/hand-button.webp" width="150" alt="手绘：按钮 · 炼丹"></a> | <a href="docs/images/showcase/hand-cave.webp"><img src="docs/images/showcase/hand-cave.webp" width="150" alt="手绘：背景 · 洞府"></a> |
+| <a href="docs/images/style/hand-item-pill.png"><img src="docs/images/style/hand-item-pill.png" width="150" alt="手绘：物品 · 凝元丹"></a> | <a href="docs/images/status/qi-induction.png"><img src="docs/images/status/qi-induction.png" width="150" alt="手绘：增益 · 引气"></a> | <a href="docs/images/style/hand-alchemy-button.png"><img src="docs/images/style/hand-alchemy-button.png" width="150" alt="手绘：按钮 · 炼丹"></a> | <a href="docs/images/ready/hand-cave.png"><img src="docs/images/ready/hand-cave.png" width="150" alt="手绘：背景 · 洞府"></a> |
 
 **卡通像素**
 
-| 物品 · 凝元丹 | 增益 · 引气 | 按钮 · 炼丹 | 背景 · 洞府 |
+| 物品 · 凝元丹 | 增益 · 引气 | 按钮 · 装备 | 背景 · 洞府 |
 | --- | --- | --- | --- |
-| <a href="docs/images/showcase/pixel-pill.webp"><img src="docs/images/showcase/pixel-pill.webp" width="150" alt="卡通像素：物品 · 凝元丹"></a> | <a href="docs/images/showcase/pixel-qi.webp"><img src="docs/images/showcase/pixel-qi.webp" width="150" alt="卡通像素：增益 · 引气"></a> | <a href="docs/images/showcase/pixel-button.webp"><img src="docs/images/showcase/pixel-button.webp" width="150" alt="卡通像素：按钮 · 炼丹"></a> | <a href="docs/images/showcase/pixel-cave.webp"><img src="docs/images/showcase/pixel-cave.webp" width="150" alt="卡通像素：背景 · 洞府"></a> |
+| <a href="docs/images/style/pixel-item-pill.png"><img src="docs/images/style/pixel-item-pill.png" width="150" alt="卡通像素：物品 · 凝元丹"></a> | <a href="docs/images/style/pixel-qi-induction.png"><img src="docs/images/style/pixel-qi-induction.png" width="150" alt="卡通像素：增益 · 引气"></a> | <a href="docs/images/pixel-buttons/icon-equipment.png"><img src="docs/images/pixel-buttons/icon-equipment.png" width="150" alt="卡通像素：按钮 · 装备"></a> | <a href="docs/images/style/pixel-cave-ui-safe.png"><img src="docs/images/style/pixel-cave-ui-safe.png" width="150" alt="卡通像素：背景 · 洞府"></a> |
 
-缩略图用深色底展示；实际出图可以另选透明底或纯色底。
+图标示例为 128 × 128；场景示例展示构图与 UI 留白，分辨率按项目选。
+
+### 像素风图标按钮
+
+方形入口用鲜明底色和易读图案；需要横向文字按钮时，建议单独交付留有叠字区的底板。战斗策略展示了带字的版本，做可复用素材时也可以把文字交给界面叠加。
+
+| 装备 | 角色信息 | 战斗策略 | 打坐 |
+| --- | --- | --- | --- |
+| <a href="docs/images/pixel-buttons/icon-equipment.png"><img src="docs/images/pixel-buttons/icon-equipment.png" width="104" alt="像素风按钮：装备"></a> | <a href="docs/images/pixel-buttons/icon-characterinfo.png"><img src="docs/images/pixel-buttons/icon-characterinfo.png" width="104" alt="像素风按钮：角色信息"></a> | <a href="docs/images/pixel-buttons/icon-strategy.png"><img src="docs/images/pixel-buttons/icon-strategy.png" width="104" alt="像素风按钮：战斗策略"></a> | <a href="docs/images/pixel-buttons/icon-meditate.png"><img src="docs/images/pixel-buttons/icon-meditate.png" width="104" alt="像素风按钮：打坐"></a> |
+
+| 参悟 | 烹饪 | 战斗 | 地图 |
+| --- | --- | --- | --- |
+| <a href="docs/images/pixel-buttons/icon-comprehend.png"><img src="docs/images/pixel-buttons/icon-comprehend.png" width="104" alt="像素风按钮：参悟"></a> | <a href="docs/images/pixel-buttons/icon-cooking.png"><img src="docs/images/pixel-buttons/icon-cooking.png" width="104" alt="像素风按钮：烹饪"></a> | <a href="docs/images/pixel-buttons/icon-fight.png"><img src="docs/images/pixel-buttons/icon-fight.png" width="104" alt="像素风按钮：战斗"></a> | <a href="docs/images/pixel-buttons/icon-map.png"><img src="docs/images/pixel-buttons/icon-map.png" width="104" alt="像素风按钮：地图"></a> |
 
 ## 先试，再装
 
@@ -51,13 +63,13 @@
 
 | 灵草 · 凝露草 | 武器 · 青玉飞剑 | 功法书 · 青云诀 | 技能图 · 回澜诀 |
 | --- | --- | --- | --- |
-| <a href="docs/images/showcase/hand-herb.webp"><img src="docs/images/showcase/hand-herb.webp" width="116" alt="手绘：灵草 · 凝露草"></a> | <a href="docs/images/showcase/hand-sword.webp"><img src="docs/images/showcase/hand-sword.webp" width="116" alt="手绘：武器 · 青玉飞剑"></a> | <a href="docs/images/showcase/hand-manual.webp"><img src="docs/images/showcase/hand-manual.webp" width="116" alt="手绘：功法书 · 青云诀"></a> | <a href="docs/images/showcase/hand-spell.webp"><img src="docs/images/showcase/hand-spell.webp" width="116" alt="手绘：技能图 · 回澜诀"></a> |
+| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="116" alt="手绘：灵草 · 凝露草"></a> | <a href="docs/images/style/hand-item-sword.png"><img src="docs/images/style/hand-item-sword.png" width="116" alt="手绘：武器 · 青玉飞剑"></a> | <a href="docs/images/style/hand-item-book.png"><img src="docs/images/style/hand-item-book.png" width="116" alt="手绘：功法书 · 青云诀"></a> | <a href="docs/images/water-dragon.png"><img src="docs/images/water-dragon.png" width="116" alt="手绘：技能图 · 回澜诀"></a> |
 
 **卡通像素**
 
 | 灵草 · 凝露草 | 武器 · 青玉飞剑 | 功法书 · 青云诀 | 技能图 · 回澜诀 |
 | --- | --- | --- | --- |
-| <a href="docs/images/showcase/pixel-herb.webp"><img src="docs/images/showcase/pixel-herb.webp" width="116" alt="卡通像素：灵草 · 凝露草"></a> | <a href="docs/images/showcase/pixel-sword.webp"><img src="docs/images/showcase/pixel-sword.webp" width="116" alt="卡通像素：武器 · 青玉飞剑"></a> | <a href="docs/images/showcase/pixel-manual.webp"><img src="docs/images/showcase/pixel-manual.webp" width="116" alt="卡通像素：功法书 · 青云诀"></a> | <a href="docs/images/showcase/pixel-spell.webp"><img src="docs/images/showcase/pixel-spell.webp" width="116" alt="卡通像素：技能图 · 回澜诀"></a> |
+| <a href="docs/images/ready/pixel-herb.png"><img src="docs/images/ready/pixel-herb.png" width="116" alt="卡通像素：灵草 · 凝露草"></a> | <a href="docs/images/style/pixel-item-sword.png"><img src="docs/images/style/pixel-item-sword.png" width="116" alt="卡通像素：武器 · 青玉飞剑"></a> | <a href="docs/images/style/pixel-item-book.png"><img src="docs/images/style/pixel-item-book.png" width="116" alt="卡通像素：功法书 · 青云诀"></a> | <a href="docs/images/style/pixel-skill-water-dragon.png"><img src="docs/images/style/pixel-skill-water-dragon.png" width="116" alt="卡通像素：技能图 · 回澜诀"></a> |
 
 [增益与减益对照](xiuxian-item-art/references/status-icons.md#增益与减益对照) · [青玉飞剑的品级对照](docs/grade-examples.md)
 
@@ -73,6 +85,6 @@ python xiuxian-item-art/scripts/check_icon.py path/to/icon.png
 
 ## 许可
 
-文档与脚本使用 [MIT License](LICENSE)。风格、品级对照图和原道具、功法示例为本仓库新制；原有六张状态示例源自《挂机修仙传》。仅已发布示例按可适用权利随本仓库以 MIT 提供，不包含游戏源码、整套原画或外部参考图。使用外部参考或具体图像模型时，需分别确认其使用许可。
+文档与脚本使用 [MIT License](LICENSE)。风格、品级对照图和原道具、功法示例为本仓库新制；原有六张状态示例源自《挂机修仙传》。仅已发布示例按可适用权利随本仓库以 MIT 提供，不包含游戏源码、整套原画或外部参考图。使用外部参考或具体图像模型时，需分别确认其使用许可。新增的八张像素风图标按钮原图仅作展示，不随 Skill ZIP 分发，不在上述 MIT 授权范围内。
 
 如果它帮你少花时间统一画风，欢迎点个 Star。
