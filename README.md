@@ -1,46 +1,40 @@
-# 修仙游戏美术提示词 Skill · Xiuxian Asset Skill
+# 修仙游戏美术 Skill · Xiuxian Asset Skill
 
-一个入口处理**物品图、状态图（Buff／Debuff）、按钮图、背景图**。默认给可复制的提示词；说「直接出图」时，如当前会话有图像生成工具，就实际生成图。
+**出一张图容易，做成一套更难。** 这个 Skill 把物品、技能、状态、按钮和背景的画风与交付规格定下来，减少反复写提示词和返工。
 
-## 快速开始
+[下载 Skill ZIP](https://github.com/link0099/xiuxian-asset-skill/raw/refs/heads/main/downloads/xiuxian-item-art.zip) · [选平台安装](docs/install.md) · [看图样](#图样示例)
 
-将 [`xiuxian-item-art/`](xiuxian-item-art) 整个目录装进 Codex 的 Skills 目录，保留 `references/` 和 `scripts/`。新开会话后直接输入：
+## 装上后能解决什么
 
-```text
-$xiuxian-item-art 青玉飞剑
-$xiuxian-item-art 青玉飞剑 类型=武器 风格=卡通像素 品级=7
-$xiuxian-item-art 封脉，减益，手绘，5品
-$xiuxian-item-art 山门，背景，卡通像素，3品
-```
-
-**只有名称必填**。类型可以是灵草、武器、功法书、丹药、技能图、增益／减益（Buff／Debuff）、按钮或背景。类型没写就按名称推断，风格默认手绘，品级默认 3。可以用自然语言，也可以显式写参数。未明确要图时只给提示词。
-
-## 参数各管什么
-
-| 参数 | 控制内容 |
+| 遇到的问题 | Skill 怎么帮 |
 | --- | --- |
-| 类型 | 决定画什么、怎么构图、用什么比例。功法书画实体书，技能图画释放效果；背景默认 16:9，按钮默认留叠字区。 |
-| 风格 | 手绘用细描线、分层上色与材质；卡通像素用醒目的轮廓、成组色块和硬边。也可指定其他风格。 |
-| 品级 1–9 | 控制材质、工艺、纹饰和效果的丰富度，不代表数值或固定颜色。背景的品级控制场景丰富度，而不是按钮或图标的稀有度。 |
-| 输出 | 默认提示词；想要图片，加「直接出图」。 |
-| 底色 | 图标默认透明，可指定纯色（如 `#243447`），也可输出同图两种底。手绘状态图例外，按游戏 Wiki 默认满幅水墨底；场景背景也默认满幅。 |
+| 换个素材就换个画风 | 同一系列沿用色板、描线／像素网格、光源和视角；换物品或升品只改该变的细节。 |
+| 不会写长提示词 | 只给素材名，自动补类型、构图、材质和画幅；有需要再指定风格、1–9 品、底色。 |
+| 图好看但游戏里不好用 | 按用途区分透明图标、状态图、叠字按钮和背景留白。明确说「直接出图」，有图像工具就生成；没有就给可复制提示词。 |
 
-一次输入多项会按单件分别交付。同系列可统一风格，再为每项单独指定品级。详见 [1–9 品级规则](xiuxian-item-art/references/quality-grades.md)。
+## 三句话上手
 
-## 直接出图，选透明或纯色
+安装后，可以直接对 Agent 说：
 
 ```text
-$xiuxian-item-art 引气，状态图，手绘，直接出图
-$xiuxian-item-art 引气，状态图，卡通像素，直接出图，透明底
-$xiuxian-item-art 炼丹图标按钮，手绘，直接出图，底色=#243447
-$xiuxian-item-art 凝露草，直接出图，透明和白底各一版
+用 xiuxian-item-art 写凝露草的提示词。
+用同一套卡通像素风做凝露草、青玉飞剑和凝元丹，分别给提示词。
+沿用这套画风，直接出凝露草，透明和白底各一版。
 ```
 
-纯色版从同一张透明底图合成，所以主体和构图不变。透明是 PNG 的真实透明通道，不是画出来的棋盘格。当前会话没有图像工具时只会给提示词，不会假装已出图。详见 [直接出图与底色](xiuxian-item-art/references/direct-render.md)。
+想更精确就加短参数，如 `青玉飞剑，武器，卡通像素，7品`。不写则默认手绘、3 品、只给提示词。手绘 Buff 默认使用 Wiki 的满幅水墨底；常规图标默认透明。品级影响材质与工艺，不代表游戏数值。见 [品级](xiuxian-item-art/references/quality-grades.md)／[底色与出图](xiuxian-item-art/references/direct-render.md)。
+
+## 下一次继续同一套风格
+
+让 Agent「整理成风格卡」，把**画风、主辅色、线条或像素网格、光源、视角和交付规格**存为项目根目录的 `asset-style.md`，或者在新对话附上这份文件。之后写「沿用风格卡，做 3 品凝元丹」即可。这样复用的是同一份规则，不依赖聊天记忆；模型仍可能有偏差，建议先验收一张，再批量出图。
+
+## 安装
+
+[平台安装指南](docs/install.md)包含 Codex、Claude Code、Claude、ChatGPT、Cursor／Grok Build、GitHub Copilot 和 OpenClaw。没有 Skills 入口也可按[免安装方法](docs/install.md#没有-skills-入口)使用提示词版。
 
 ## 图样示例
 
-每行一种风格，每列一种素材；点击缩略图看单张。洞府的低对比石台给 UI 留位置，引气用向掌心收拢的灵气表现状态；炼丹按钮用丹炉符号、亮边和底部厚度表现可点击，而不是空底板。外部参考图只用于提炼画法，不随仓库分发。
+每行一种风格，每列一种素材。点击缩略图看单张。外部原图不随仓库分发。
 
 **手绘**
 
@@ -54,7 +48,7 @@ $xiuxian-item-art 凝露草，直接出图，透明和白底各一版
 | --- | --- | --- | --- |
 | <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="112" alt="像素 物品 · 凝露草"></a> | <a href="docs/images/style/pixel-qi-induction.png"><img src="docs/images/style/pixel-qi-induction.png" width="112" alt="像素 状态 · 引气"></a> | <a href="docs/images/style/pixel-alchemy-button-rose.png"><img src="docs/images/style/pixel-alchemy-button-rose.png" width="112" alt="像素 图标按钮 · 炼丹"></a> | <a href="docs/images/style/pixel-cave-ui-safe.png"><img src="docs/images/style/pixel-cave-ui-safe.png" width="112" alt="像素 背景 · 洞府"></a> |
 
-表里的状态图是正向增益（Buff）。想看减益，可看[封脉的手绘／像素对照](xiuxian-item-art/references/status-icons.md#增益与减益对照)。这些是画风预览，不代表所有图都可直接用作游戏交付件。原有的四张透明图标和六张状态图也保留在 [示例素材目录](docs/images)。
+更多状态：[增益与减益对照](xiuxian-item-art/references/status-icons.md#增益与减益对照)。
 
 ## 物品与技能细分类
 
