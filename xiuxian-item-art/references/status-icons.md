@@ -8,9 +8,9 @@
 
 | 手绘 · 锻体增益 | 像素 · 锻体增益 | 手绘 · 封脉减益 | 像素 · 封脉减益 |
 | --- | --- | --- | --- |
-| <a href="../../docs/images/status/training-strength.png"><img src="../../docs/images/status/training-strength.png" width="88" alt="手绘 · 锻体增益"></a> | <a href="../../docs/images/style/pixel-buff-training.png"><img src="../../docs/images/style/pixel-buff-training.png" width="88" alt="像素 · 锻体增益"></a> | <a href="../../docs/images/status/sealed-meridians.png"><img src="../../docs/images/status/sealed-meridians.png" width="88" alt="手绘 · 封脉减益"></a> | <a href="../../docs/images/style/pixel-debuff-seal.png"><img src="../../docs/images/style/pixel-debuff-seal.png" width="88" alt="像素 · 封脉减益"></a> |
+| <a href="../../docs/images/status/training-strength.png"><img src="../../docs/images/status/training-strength.png" width="88" alt="手绘 · 锻体增益"></a> | <a href="../../docs/images/style/pixel-buff-training.png"><img src="../../docs/images/style/pixel-buff-training.png" width="88" alt="像素 · 锻体增益"></a> | <a href="../../docs/images/status/hand-sealed-meridians-wiki.png"><img src="../../docs/images/status/hand-sealed-meridians-wiki.png" width="88" alt="手绘 · 封脉减益"></a> | <a href="../../docs/images/style/pixel-debuff-seal.png"><img src="../../docs/images/style/pixel-debuff-seal.png" width="88" alt="像素 · 封脉减益"></a> |
 
-锻体用完整、向上的拳势表现强化；封脉用交叉封束表现阻滞。这对图即使不看配色，也能靠轮廓区分。
+锻体用完整、向上的拳势表现强化；封脉用交叉封束和被截断的灵流表现阻滞。手绘版采用满幅墨蓝背景，像素版仍是透明底。这对图即使不看配色，也能靠轮廓区分。
 
 ## 手绘状态图：Wiki 基准
 
