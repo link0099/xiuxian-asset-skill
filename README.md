@@ -1,6 +1,6 @@
 # 修仙游戏美术提示词 Skill · Xiuxian Asset Skill
 
-一个入口生成**物品图、状态图（Buff／Debuff）、按钮图、背景图**的出图提示词。只写素材名或一句用途，Skill 自动补齐画风、主体、配色、构图和交付要求。默认输出可直接复制的提示词，**不自动出图**。
+一个入口处理**物品图、状态图（Buff／Debuff）、按钮图、背景图**。默认给可复制的提示词；说「直接出图」时，如当前会话有图像生成工具，就实际生成图。
 
 ## 快速开始
 
@@ -13,17 +13,29 @@ $xiuxian-item-art 封脉，减益，手绘，5品
 $xiuxian-item-art 山门，背景，卡通像素，3品
 ```
 
-**只有名称必填**。类型可以是灵草、武器、功法书、丹药、技能图、增益／减益（Buff／Debuff）、按钮或背景。类型没写就按名称推断，风格默认手绘，品级默认 3。可以用自然语言，也可以显式写参数。默认只给一段可直接复制的提示词，不调用出图工具。
+**只有名称必填**。类型可以是灵草、武器、功法书、丹药、技能图、增益／减益（Buff／Debuff）、按钮或背景。类型没写就按名称推断，风格默认手绘，品级默认 3。可以用自然语言，也可以显式写参数。未明确要图时只给提示词。
 
-## 三个参数各管什么
+## 参数各管什么
 
 | 参数 | 控制内容 |
 | --- | --- |
 | 类型 | 决定画什么、怎么构图、用什么比例。功法书画实体书，技能图画释放效果；背景默认 16:9，按钮默认留叠字区。 |
 | 风格 | 手绘用细描线、分层上色与材质；卡通像素用醒目的轮廓、成组色块和硬边。也可指定其他风格。 |
 | 品级 1–9 | 控制材质、工艺、纹饰和效果的丰富度，不代表数值或固定颜色。背景的品级控制场景丰富度，而不是按钮或图标的稀有度。 |
+| 输出 | 默认提示词；想要图片，加「直接出图」。 |
+| 底色 | 图标默认透明，可指定纯色（如 `#243447`），也可输出同图两种底。场景背景默认满幅。 |
 
-一次输入多项会分别给提示词。同系列可统一风格，再为每项单独指定品级。详见 [1–9 品级规则](xiuxian-item-art/references/quality-grades.md)。
+一次输入多项会按单件分别交付。同系列可统一风格，再为每项单独指定品级。详见 [1–9 品级规则](xiuxian-item-art/references/quality-grades.md)。
+
+## 直接出图，选透明或纯色
+
+```text
+$xiuxian-item-art 引气，状态图，卡通像素，直接出图，透明底
+$xiuxian-item-art 炼丹图标按钮，手绘，直接出图，底色=#243447
+$xiuxian-item-art 凝露草，直接出图，透明和白底各一版
+```
+
+纯色版从同一张透明底图合成，所以主体和构图不变。透明是 PNG 的真实透明通道，不是画出来的棋盘格。当前会话没有图像工具时只会给提示词，不会假装已出图。详见 [直接出图与底色](xiuxian-item-art/references/direct-render.md)。
 
 ## 图样示例
 
@@ -33,7 +45,7 @@ $xiuxian-item-art 山门，背景，卡通像素，3品
 
 | 物品 · 凝露草 | 状态 · 引气 | 图标按钮 · 炼丹 | 背景 · 洞府 |
 | --- | --- | --- | --- |
-| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="112" alt="手绘 物品 · 凝露草"></a> | <a href="docs/images/style/hand-qi-induction.png"><img src="docs/images/style/hand-qi-induction.png" width="112" alt="手绘 状态 · 引气"></a> | <a href="docs/images/style/hand-alchemy-button.png"><img src="docs/images/style/hand-alchemy-button.png" width="112" alt="手绘 图标按钮 · 炼丹"></a> | <a href="docs/images/style/hand-painted-background.png"><img src="docs/images/style/hand-painted-background.png" width="112" alt="手绘 背景 · 洞府"></a> |
+| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="112" alt="手绘 物品 · 凝露草"></a> | <a href="docs/images/status/qi-induction.png"><img src="docs/images/status/qi-induction.png" width="112" alt="手绘 状态 · 引气"></a> | <a href="docs/images/style/hand-alchemy-button.png"><img src="docs/images/style/hand-alchemy-button.png" width="112" alt="手绘 图标按钮 · 炼丹"></a> | <a href="docs/images/style/hand-painted-background.png"><img src="docs/images/style/hand-painted-background.png" width="112" alt="手绘 背景 · 洞府"></a> |
 
 **卡通像素**
 
