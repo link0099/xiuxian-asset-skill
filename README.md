@@ -9,11 +9,11 @@
 | 你输入 | 得到什么 |
 | --- | --- |
 | `$xiuxian-item-art 凝露草` | 物品图提示词：国风手绘、清楚剪影、透明底。 |
-| `$xiuxian-item-art 火毒减益` | 状态图提示词：用向内纠缠的火势表现受扰，不只靠颜色。 |
+| `$xiuxian-item-art 锻体增益` | 状态图提示词：用上扬拳势和聚拢的金色灵气表现强化，不只靠颜色。 |
 | `$xiuxian-item-art 炼丹按钮` | 按钮素材提示词：横向无字底板，预留中央文字区。 |
 | `$xiuxian-item-art 洞府背景` | 场景提示词：横向全幅，预留游戏内容叠加的位置。 |
 
-也可以一次说「凝露草、火毒减益、炼丹按钮、洞府背景，做成同一套像素风」。会输出**四条独立提示词**，共用美术风格，不拼成一张图。想换画风、改尺寸或指定预留区域，加几个字就行。
+也可以一次说「凝露草、锻体增益、炼丹按钮、洞府背景，做成同一套像素风」。会输出**四条独立提示词**，共用美术风格，不拼成一张图。想换画风、改尺寸或指定预留区域，加几个字就行。
 
 ## 默认怎么选
 
@@ -30,17 +30,39 @@
 
 **手绘**
 
-| 物品 · 凝露草 | 状态 · 火毒减益 | 按钮 · 炼丹 | 背景 · 洞府 |
+| 物品 · 凝露草 | 状态 · 锻体增益 | 按钮 · 炼丹 | 背景 · 洞府 |
 | --- | --- | --- | --- |
-| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="112" alt="手绘 物品 · 凝露草"></a> | <a href="docs/images/status/fire-affliction.png"><img src="docs/images/status/fire-affliction.png" width="112" alt="手绘 状态 · 火毒减益"></a> | <a href="docs/images/style/hand-painted-button.png"><img src="docs/images/style/hand-painted-button.png" width="112" alt="手绘 按钮 · 炼丹"></a> | <a href="docs/images/style/hand-painted-background.png"><img src="docs/images/style/hand-painted-background.png" width="112" alt="手绘 背景 · 洞府"></a> |
+| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="112" alt="手绘 物品 · 凝露草"></a> | <a href="docs/images/status/training-strength.png"><img src="docs/images/status/training-strength.png" width="112" alt="手绘 状态 · 锻体增益"></a> | <a href="docs/images/style/hand-painted-button.png"><img src="docs/images/style/hand-painted-button.png" width="112" alt="手绘 按钮 · 炼丹"></a> | <a href="docs/images/style/hand-painted-background.png"><img src="docs/images/style/hand-painted-background.png" width="112" alt="手绘 背景 · 洞府"></a> |
 
 **像素**
 
-| 物品 · 凝露草 | 状态 · 火毒减益 | 按钮 · 炼丹 | 背景 · 洞府 |
+| 物品 · 凝露草 | 状态 · 锻体增益 | 按钮 · 炼丹 | 背景 · 洞府 |
 | --- | --- | --- | --- |
-| <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="112" alt="像素 物品 · 凝露草"></a> | <a href="docs/images/style/pixel-status.png"><img src="docs/images/style/pixel-status.png" width="112" alt="像素 状态 · 火毒减益"></a> | <a href="docs/images/style/pixel-button.png"><img src="docs/images/style/pixel-button.png" width="112" alt="像素 按钮 · 炼丹"></a> | <a href="docs/images/style/pixel-background.png"><img src="docs/images/style/pixel-background.png" width="112" alt="像素 背景 · 洞府"></a> |
+| <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="112" alt="像素 物品 · 凝露草"></a> | <a href="docs/images/style/pixel-buff-training.png"><img src="docs/images/style/pixel-buff-training.png" width="112" alt="像素 状态 · 锻体增益"></a> | <a href="docs/images/style/pixel-button.png"><img src="docs/images/style/pixel-button.png" width="112" alt="像素 按钮 · 炼丹"></a> | <a href="docs/images/style/pixel-background.png"><img src="docs/images/style/pixel-background.png" width="112" alt="像素 背景 · 洞府"></a> |
 
-这是风格对照，不代表所有预览图都可直接作为游戏交付件。原有的四张透明图标和六张状态图也保留在 [示例素材目录](docs/images)。
+表里的状态图是正向增益（Buff）。想看减益，可看[封脉的手绘／像素对照](xiuxian-item-art/references/status-icons.md#增益与减益对照)。这些是画风预览，不代表所有图都可直接用作游戏交付件。原有的四张透明图标和六张状态图也保留在 [示例素材目录](docs/images)。
+
+## 物品与技能细分类
+
+四种实体物品放在一排；技能图单独对照，避免和背包里的功法书混淆。
+
+**手绘物品**
+
+| 灵草 · 凝露草 | 武器 · 青玉飞剑 | 功法书 · 青云诀 | 丹药 · 凝元丹 |
+| --- | --- | --- | --- |
+| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="88" alt="手绘 灵草 · 凝露草"></a> | <a href="docs/images/style/hand-item-sword.png"><img src="docs/images/style/hand-item-sword.png" width="88" alt="手绘 武器 · 青玉飞剑"></a> | <a href="docs/images/style/hand-item-book.png"><img src="docs/images/style/hand-item-book.png" width="88" alt="手绘 功法书 · 青云诀"></a> | <a href="docs/images/style/hand-item-pill.png"><img src="docs/images/style/hand-item-pill.png" width="88" alt="手绘 丹药 · 凝元丹"></a> |
+
+**像素物品**
+
+| 灵草 · 凝露草 | 武器 · 青玉飞剑 | 功法书 · 青云诀 | 丹药 · 凝元丹 |
+| --- | --- | --- | --- |
+| <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="88" alt="像素 灵草 · 凝露草"></a> | <a href="docs/images/style/pixel-item-sword.png"><img src="docs/images/style/pixel-item-sword.png" width="88" alt="像素 武器 · 青玉飞剑"></a> | <a href="docs/images/style/pixel-item-book.png"><img src="docs/images/style/pixel-item-book.png" width="88" alt="像素 功法书 · 青云诀"></a> | <a href="docs/images/style/pixel-item-pill.png"><img src="docs/images/style/pixel-item-pill.png" width="88" alt="像素 丹药 · 凝元丹"></a> |
+
+**技能图 · 回澜诀**（画释放时的水龙，不画书）
+
+| 手绘 | 像素 |
+| --- | --- |
+| <a href="docs/images/water-dragon.png"><img src="docs/images/water-dragon.png" width="88" alt="手绘技能 回澜诀"></a> | <a href="docs/images/style/pixel-skill-water-dragon.png"><img src="docs/images/style/pixel-skill-water-dragon.png" width="88" alt="像素技能 回澜诀"></a> |
 
 ## 可选：检查透明 PNG
 
