@@ -4,9 +4,23 @@
 
 **只写素材名，把物品、Buff、按钮和背景做成同一套游戏美术。** 适合正在做修仙或东方奇幻 RPG 的独立开发者：用风格卡锁定色板、描线和光源；做新素材或升品时，只改该变的细节。
 
-| 手绘 · 引气 | 卡通像素 · 炼丹按钮 | 同一把剑 · 1 品 / 9 品 |
-| --- | --- | --- |
-| <a href="docs/images/status/qi-induction.png"><img src="docs/images/status/qi-induction.png" width="104" alt="手绘 Buff：引气"></a> | <a href="docs/images/style/pixel-alchemy-button-rose.png"><img src="docs/images/style/pixel-alchemy-button-rose.png" width="104" alt="卡通像素炼丹按钮"></a> | <a href="#同一物品的品级对照"><img src="docs/images/grades/hand-sword-1.png" width="82" alt="青玉飞剑 1 品"> <img src="docs/images/grades/hand-sword-9.png" width="82" alt="青玉飞剑 9 品"></a> |
+## 图样示例
+
+同一套「青玉洞府」素材，用手绘和像素分别呈现。两种风格共用墨蓝、青玉和暖金，点击小图看大图。
+
+**手绘**
+
+| 物品 · 凝元丹 | 增益 · 引气 | 按钮 · 炼丹 | 背景 · 洞府 |
+| --- | --- | --- | --- |
+| <a href="docs/images/showcase/hand-pill.webp"><img src="docs/images/showcase/hand-pill.webp" width="150" alt="手绘：物品 · 凝元丹"></a> | <a href="docs/images/showcase/hand-qi.webp"><img src="docs/images/showcase/hand-qi.webp" width="150" alt="手绘：增益 · 引气"></a> | <a href="docs/images/showcase/hand-button.webp"><img src="docs/images/showcase/hand-button.webp" width="150" alt="手绘：按钮 · 炼丹"></a> | <a href="docs/images/showcase/hand-cave.webp"><img src="docs/images/showcase/hand-cave.webp" width="150" alt="手绘：背景 · 洞府"></a> |
+
+**卡通像素**
+
+| 物品 · 凝元丹 | 增益 · 引气 | 按钮 · 炼丹 | 背景 · 洞府 |
+| --- | --- | --- | --- |
+| <a href="docs/images/showcase/pixel-pill.webp"><img src="docs/images/showcase/pixel-pill.webp" width="150" alt="卡通像素：物品 · 凝元丹"></a> | <a href="docs/images/showcase/pixel-qi.webp"><img src="docs/images/showcase/pixel-qi.webp" width="150" alt="卡通像素：增益 · 引气"></a> | <a href="docs/images/showcase/pixel-button.webp"><img src="docs/images/showcase/pixel-button.webp" width="150" alt="卡通像素：按钮 · 炼丹"></a> | <a href="docs/images/showcase/pixel-cave.webp"><img src="docs/images/showcase/pixel-cave.webp" width="150" alt="卡通像素：背景 · 洞府"></a> |
+
+缩略图用深色底展示；实际出图可以另选透明底或纯色底。
 
 ## 先试，再装
 
@@ -31,61 +45,21 @@
 
 [分平台安装](docs/install.md)覆盖 Codex、Claude Code、Claude、ChatGPT、Cursor／Grok Build、GitHub Copilot、OpenClaw。没有安装权限也可用免安装试用页。
 
-## 图样示例
-
-每行一种风格，每列一种素材。点击缩略图看单张。外部原图不随仓库分发。
+## 更多示例
 
 **手绘**
 
-| 物品 · 凝露草 | 状态 · 引气 | 图标按钮 · 炼丹 | 背景 · 洞府 |
+| 灵草 · 凝露草 | 武器 · 青玉飞剑 | 功法书 · 青云诀 | 技能图 · 回澜诀 |
 | --- | --- | --- | --- |
-| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="112" alt="手绘 物品 · 凝露草"></a> | <a href="docs/images/status/qi-induction.png"><img src="docs/images/status/qi-induction.png" width="112" alt="手绘 状态 · 引气"></a> | <a href="docs/images/style/hand-alchemy-button.png"><img src="docs/images/style/hand-alchemy-button.png" width="112" alt="手绘 图标按钮 · 炼丹"></a> | <a href="docs/images/style/hand-painted-background.png"><img src="docs/images/style/hand-painted-background.png" width="112" alt="手绘 背景 · 洞府"></a> |
+| <a href="docs/images/showcase/hand-herb.webp"><img src="docs/images/showcase/hand-herb.webp" width="116" alt="手绘：灵草 · 凝露草"></a> | <a href="docs/images/showcase/hand-sword.webp"><img src="docs/images/showcase/hand-sword.webp" width="116" alt="手绘：武器 · 青玉飞剑"></a> | <a href="docs/images/showcase/hand-manual.webp"><img src="docs/images/showcase/hand-manual.webp" width="116" alt="手绘：功法书 · 青云诀"></a> | <a href="docs/images/showcase/hand-spell.webp"><img src="docs/images/showcase/hand-spell.webp" width="116" alt="手绘：技能图 · 回澜诀"></a> |
 
 **卡通像素**
 
-| 物品 · 凝露草 | 状态 · 引气 | 图标按钮 · 炼丹 | 背景 · 洞府 |
+| 灵草 · 凝露草 | 武器 · 青玉飞剑 | 功法书 · 青云诀 | 技能图 · 回澜诀 |
 | --- | --- | --- | --- |
-| <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="112" alt="像素 物品 · 凝露草"></a> | <a href="docs/images/style/pixel-qi-induction.png"><img src="docs/images/style/pixel-qi-induction.png" width="112" alt="像素 状态 · 引气"></a> | <a href="docs/images/style/pixel-alchemy-button-rose.png"><img src="docs/images/style/pixel-alchemy-button-rose.png" width="112" alt="像素 图标按钮 · 炼丹"></a> | <a href="docs/images/style/pixel-cave-ui-safe.png"><img src="docs/images/style/pixel-cave-ui-safe.png" width="112" alt="像素 背景 · 洞府"></a> |
+| <a href="docs/images/showcase/pixel-herb.webp"><img src="docs/images/showcase/pixel-herb.webp" width="116" alt="卡通像素：灵草 · 凝露草"></a> | <a href="docs/images/showcase/pixel-sword.webp"><img src="docs/images/showcase/pixel-sword.webp" width="116" alt="卡通像素：武器 · 青玉飞剑"></a> | <a href="docs/images/showcase/pixel-manual.webp"><img src="docs/images/showcase/pixel-manual.webp" width="116" alt="卡通像素：功法书 · 青云诀"></a> | <a href="docs/images/showcase/pixel-spell.webp"><img src="docs/images/showcase/pixel-spell.webp" width="116" alt="卡通像素：技能图 · 回澜诀"></a> |
 
-更多状态：[增益与减益对照](xiuxian-item-art/references/status-icons.md#增益与减益对照)。
-
-## 物品与技能细分类
-
-四种实体物品放在一排；技能图单独对照，避免和背包里的功法书混淆。
-
-**手绘物品**
-
-| 灵草 · 凝露草 | 武器 · 青玉飞剑 | 功法书 · 青云诀 | 丹药 · 凝元丹 |
-| --- | --- | --- | --- |
-| <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="88" alt="手绘 灵草 · 凝露草"></a> | <a href="docs/images/style/hand-item-sword.png"><img src="docs/images/style/hand-item-sword.png" width="88" alt="手绘 武器 · 青玉飞剑"></a> | <a href="docs/images/style/hand-item-book.png"><img src="docs/images/style/hand-item-book.png" width="88" alt="手绘 功法书 · 青云诀"></a> | <a href="docs/images/style/hand-item-pill.png"><img src="docs/images/style/hand-item-pill.png" width="88" alt="手绘 丹药 · 凝元丹"></a> |
-
-**卡通像素物品**
-
-| 灵草 · 凝露草 | 武器 · 青玉飞剑 | 功法书 · 青云诀 | 丹药 · 凝元丹 |
-| --- | --- | --- | --- |
-| <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="88" alt="像素 灵草 · 凝露草"></a> | <a href="docs/images/style/pixel-item-sword.png"><img src="docs/images/style/pixel-item-sword.png" width="88" alt="像素 武器 · 青玉飞剑"></a> | <a href="docs/images/style/pixel-item-book.png"><img src="docs/images/style/pixel-item-book.png" width="88" alt="像素 功法书 · 青云诀"></a> | <a href="docs/images/style/pixel-item-pill.png"><img src="docs/images/style/pixel-item-pill.png" width="88" alt="像素 丹药 · 凝元丹"></a> |
-
-**技能图 · 回澜诀**（画释放时的水龙，不画书）
-
-| 手绘 | 像素 |
-| --- | --- |
-| <a href="docs/images/water-dragon.png"><img src="docs/images/water-dragon.png" width="88" alt="手绘技能 回澜诀"></a> | <a href="docs/images/style/pixel-skill-water-dragon.png"><img src="docs/images/style/pixel-skill-water-dragon.png" width="88" alt="像素技能 回澜诀"></a> |
-
-## 同一物品的品级对照
-
-青玉飞剑保留相同的视角、基础造型和主色，差别主要看护手工艺、剑刃材质和局部灵气。下面展示 1、4、7、9 四档；完整规则覆盖 1–9 品。
-
-**手绘**
-
-| 1 品 | 4 品 | 7 品 | 9 品 |
-| --- | --- | --- | --- |
-| <a href="docs/images/grades/hand-sword-1.png"><img src="docs/images/grades/hand-sword-1.png" width="88" alt="手绘 青玉飞剑 1 品"></a> | <a href="docs/images/grades/hand-sword-4.png"><img src="docs/images/grades/hand-sword-4.png" width="88" alt="手绘 青玉飞剑 4 品"></a> | <a href="docs/images/grades/hand-sword-7.png"><img src="docs/images/grades/hand-sword-7.png" width="88" alt="手绘 青玉飞剑 7 品"></a> | <a href="docs/images/grades/hand-sword-9.png"><img src="docs/images/grades/hand-sword-9.png" width="88" alt="手绘 青玉飞剑 9 品"></a> |
-
-**卡通像素**
-
-| 1 品 | 4 品 | 7 品 | 9 品 |
-| --- | --- | --- | --- |
-| <a href="docs/images/grades/pixel-sword-1.png"><img src="docs/images/grades/pixel-sword-1.png" width="88" alt="卡通像素 青玉飞剑 1 品"></a> | <a href="docs/images/grades/pixel-sword-4.png"><img src="docs/images/grades/pixel-sword-4.png" width="88" alt="卡通像素 青玉飞剑 4 品"></a> | <a href="docs/images/grades/pixel-sword-7.png"><img src="docs/images/grades/pixel-sword-7.png" width="88" alt="卡通像素 青玉飞剑 7 品"></a> | <a href="docs/images/grades/pixel-sword-9.png"><img src="docs/images/grades/pixel-sword-9.png" width="88" alt="卡通像素 青玉飞剑 9 品"></a> |
+[增益与减益对照](xiuxian-item-art/references/status-icons.md#增益与减益对照) · [青玉飞剑的品级对照](docs/grade-examples.md)
 
 ## 可选：检查透明 PNG
 

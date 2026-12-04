@@ -4,9 +4,23 @@
 
 **Keep the same art direction across your cultivation RPG.** Turn short requests into consistent prompts for item icons, spell effects, buffs and debuffs, UI buttons, and scene backgrounds.
 
-| Hand-painted qi buff | Pixel-art alchemy button | One sword, two grades |
-| --- | --- | --- |
-| <img src="docs/images/status/qi-induction.png" width="104" alt="Hand-painted qi gathering buff"> | <img src="docs/images/style/pixel-alchemy-button-rose.png" width="104" alt="Pink pixel-art alchemy button"> | <img src="docs/images/grades/hand-sword-1.png" width="82" alt="Grade 1 jade sword"> <img src="docs/images/grades/hand-sword-9.png" width="82" alt="Grade 9 jade sword"> |
+## Gallery
+
+The same Jade Sanctuary asset set in two styles, sharing an ink-blue, jade, and amber palette. Click any thumbnail to enlarge it.
+
+**Hand-painted**
+
+| Item · Spirit pill | Buff · Qi gathering | UI · Alchemy button | Scene · Cave sanctuary |
+| --- | --- | --- | --- |
+| <a href="docs/images/showcase/hand-pill.webp"><img src="docs/images/showcase/hand-pill.webp" width="150" alt="Hand-painted: Item · Spirit pill"></a> | <a href="docs/images/showcase/hand-qi.webp"><img src="docs/images/showcase/hand-qi.webp" width="150" alt="Hand-painted: Buff · Qi gathering"></a> | <a href="docs/images/showcase/hand-button.webp"><img src="docs/images/showcase/hand-button.webp" width="150" alt="Hand-painted: UI · Alchemy button"></a> | <a href="docs/images/showcase/hand-cave.webp"><img src="docs/images/showcase/hand-cave.webp" width="150" alt="Hand-painted: Scene · Cave sanctuary"></a> |
+
+**Cartoon pixel art**
+
+| Item · Spirit pill | Buff · Qi gathering | UI · Alchemy button | Scene · Cave sanctuary |
+| --- | --- | --- | --- |
+| <a href="docs/images/showcase/pixel-pill.webp"><img src="docs/images/showcase/pixel-pill.webp" width="150" alt="Pixel art: Item · Spirit pill"></a> | <a href="docs/images/showcase/pixel-qi.webp"><img src="docs/images/showcase/pixel-qi.webp" width="150" alt="Pixel art: Buff · Qi gathering"></a> | <a href="docs/images/showcase/pixel-button.webp"><img src="docs/images/showcase/pixel-button.webp" width="150" alt="Pixel art: UI · Alchemy button"></a> | <a href="docs/images/showcase/pixel-cave.webp"><img src="docs/images/showcase/pixel-cave.webp" width="150" alt="Pixel art: Scene · Cave sanctuary"></a> |
+
+These are dark-background previews; you can request transparent or solid backgrounds for new assets.
 
 Save a style card to reuse your palette, outlines, lighting, and camera angle across sessions. Change an asset's grade through materials, craftsmanship, and effects, not just hue. Choose hand-painted or pixel art, transparent PNG or a solid background. A solid variant can reuse the same transparent master rather than redraw it.
 
