@@ -4,29 +4,30 @@
 
 ## 快速开始
 
-将 [`xiuxian-item-art/`](xiuxian-item-art) 整个目录装进 Codex 的 Skills 目录，保留 `references/` 和 `scripts/`。可以放在项目的 `.agents/skills/`，也可用宿主已配置的用户级目录。新开 Codex 会话后，从下面任意一句开始：
+将 [`xiuxian-item-art/`](xiuxian-item-art) 整个目录装进 Codex 的 Skills 目录，保留 `references/` 和 `scripts/`。新开会话后直接输入：
 
-| 你输入 | 得到什么 |
+```text
+$xiuxian-item-art 青玉飞剑
+$xiuxian-item-art 青玉飞剑 类型=武器 风格=卡通像素 品级=7
+$xiuxian-item-art 封脉，减益，手绘，5品
+$xiuxian-item-art 山门，背景，卡通像素，3品
+```
+
+**只有名称必填**。类型可以是灵草、武器、功法书、丹药、技能图、增益／减益（Buff／Debuff）、按钮或背景。类型没写就按名称推断，风格默认手绘，品级默认 3。可以用自然语言，也可以显式写参数。默认只给一段可直接复制的提示词，不调用出图工具。
+
+## 三个参数各管什么
+
+| 参数 | 控制内容 |
 | --- | --- |
-| `$xiuxian-item-art 凝露草` | 物品图提示词：国风手绘、清楚剪影、透明底。 |
-| `$xiuxian-item-art 锻体增益` | 状态图提示词：用上扬拳势和聚拢的金色灵气表现强化，不只靠颜色。 |
-| `$xiuxian-item-art 炼丹按钮` | 按钮素材提示词：横向无字底板，预留中央文字区。 |
-| `$xiuxian-item-art 洞府背景` | 场景提示词：横向全幅，预留游戏内容叠加的位置。 |
+| 类型 | 决定画什么、怎么构图、用什么比例。功法书画实体书，技能图画释放效果；背景默认 16:9，按钮默认留叠字区。 |
+| 风格 | 手绘用细描线、分层上色与材质；卡通像素用醒目的轮廓、成组色块和硬边。也可指定其他风格。 |
+| 品级 1–9 | 控制材质、工艺、纹饰和效果的丰富度，不代表数值或固定颜色。背景的品级控制场景丰富度，而不是按钮或图标的稀有度。 |
 
-也可以一次说「凝露草、锻体增益、炼丹按钮、洞府背景，做成同一套像素风」。会输出**四条独立提示词**，共用美术风格，不拼成一张图。想换画风、改尺寸或指定预留区域，加几个字就行。
-
-## 默认怎么选
-
-- **物品与功法特效**：默认 128×128 透明 PNG。物品重材质，功法重动势。
-- **增益与减益**：默认 128×128 透明 PNG；小图靠轮廓和动势识别，按需改满幅背景。
-- **按钮**：默认横向独立素材；玩法名称不直接画进图，交给界面叠字。
-- **背景**：默认桌面横版 16:9 满幅场景。手机竖屏或已有布局按实际用途调整，不用图标尺寸。
-
-风格始终写进每条提示词。推荐 **手绘**（细描线、清晰明暗）和 **像素**（固定网格、少色盘）两种。只写素材名时先给手绘版；加「像素」即切换，加「两种」就各给一版。已有项目规范或参考图时优先沿用。不依赖任何单一游戏的数值或文件目录。
+一次输入多项会分别给提示词。同系列可统一风格，再为每项单独指定品级。详见 [1–9 品级规则](xiuxian-item-art/references/quality-grades.md)。
 
 ## 图样示例
 
-每行一种风格，每列一种素材。点击缩略图可看单张。
+每行一种风格，每列一种素材；点击缩略图看单张。洞府的低对比石台给 UI 留位置，Buff 缩小后仍能认出动作。外部参考图只用于提炼画法，不随仓库分发。
 
 **手绘**
 
@@ -34,11 +35,11 @@
 | --- | --- | --- | --- |
 | <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="112" alt="手绘 物品 · 凝露草"></a> | <a href="docs/images/status/training-strength.png"><img src="docs/images/status/training-strength.png" width="112" alt="手绘 状态 · 锻体增益"></a> | <a href="docs/images/style/hand-painted-button.png"><img src="docs/images/style/hand-painted-button.png" width="112" alt="手绘 按钮 · 炼丹"></a> | <a href="docs/images/style/hand-painted-background.png"><img src="docs/images/style/hand-painted-background.png" width="112" alt="手绘 背景 · 洞府"></a> |
 
-**像素**
+**卡通像素**
 
 | 物品 · 凝露草 | 状态 · 锻体增益 | 按钮 · 炼丹 | 背景 · 洞府 |
 | --- | --- | --- | --- |
-| <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="112" alt="像素 物品 · 凝露草"></a> | <a href="docs/images/style/pixel-buff-training.png"><img src="docs/images/style/pixel-buff-training.png" width="112" alt="像素 状态 · 锻体增益"></a> | <a href="docs/images/style/pixel-button.png"><img src="docs/images/style/pixel-button.png" width="112" alt="像素 按钮 · 炼丹"></a> | <a href="docs/images/style/pixel-background.png"><img src="docs/images/style/pixel-background.png" width="112" alt="像素 背景 · 洞府"></a> |
+| <a href="docs/images/style/pixel-item.png"><img src="docs/images/style/pixel-item.png" width="112" alt="像素 物品 · 凝露草"></a> | <a href="docs/images/style/pixel-buff-training.png"><img src="docs/images/style/pixel-buff-training.png" width="112" alt="像素 状态 · 锻体增益"></a> | <a href="docs/images/style/pixel-button.png"><img src="docs/images/style/pixel-button.png" width="112" alt="像素 按钮 · 炼丹"></a> | <a href="docs/images/style/pixel-cave-ui-safe.png"><img src="docs/images/style/pixel-cave-ui-safe.png" width="112" alt="像素 背景 · 洞府"></a> |
 
 表里的状态图是正向增益（Buff）。想看减益，可看[封脉的手绘／像素对照](xiuxian-item-art/references/status-icons.md#增益与减益对照)。这些是画风预览，不代表所有图都可直接用作游戏交付件。原有的四张透明图标和六张状态图也保留在 [示例素材目录](docs/images)。
 
@@ -52,7 +53,7 @@
 | --- | --- | --- | --- |
 | <a href="docs/images/dew-grass.png"><img src="docs/images/dew-grass.png" width="88" alt="手绘 灵草 · 凝露草"></a> | <a href="docs/images/style/hand-item-sword.png"><img src="docs/images/style/hand-item-sword.png" width="88" alt="手绘 武器 · 青玉飞剑"></a> | <a href="docs/images/style/hand-item-book.png"><img src="docs/images/style/hand-item-book.png" width="88" alt="手绘 功法书 · 青云诀"></a> | <a href="docs/images/style/hand-item-pill.png"><img src="docs/images/style/hand-item-pill.png" width="88" alt="手绘 丹药 · 凝元丹"></a> |
 
-**像素物品**
+**卡通像素物品**
 
 | 灵草 · 凝露草 | 武器 · 青玉飞剑 | 功法书 · 青云诀 | 丹药 · 凝元丹 |
 | --- | --- | --- | --- |
@@ -63,6 +64,22 @@
 | 手绘 | 像素 |
 | --- | --- |
 | <a href="docs/images/water-dragon.png"><img src="docs/images/water-dragon.png" width="88" alt="手绘技能 回澜诀"></a> | <a href="docs/images/style/pixel-skill-water-dragon.png"><img src="docs/images/style/pixel-skill-water-dragon.png" width="88" alt="像素技能 回澜诀"></a> |
+
+## 同一物品的品级对照
+
+青玉飞剑保留相同的视角、基础造型和主色，差别主要看护手工艺、剑刃材质和局部灵气。下面展示 1、4、7、9 四档；完整规则覆盖 1–9 品。
+
+**手绘**
+
+| 1 品 | 4 品 | 7 品 | 9 品 |
+| --- | --- | --- | --- |
+| <a href="docs/images/grades/hand-sword-1.png"><img src="docs/images/grades/hand-sword-1.png" width="88" alt="手绘 青玉飞剑 1 品"></a> | <a href="docs/images/grades/hand-sword-4.png"><img src="docs/images/grades/hand-sword-4.png" width="88" alt="手绘 青玉飞剑 4 品"></a> | <a href="docs/images/grades/hand-sword-7.png"><img src="docs/images/grades/hand-sword-7.png" width="88" alt="手绘 青玉飞剑 7 品"></a> | <a href="docs/images/grades/hand-sword-9.png"><img src="docs/images/grades/hand-sword-9.png" width="88" alt="手绘 青玉飞剑 9 品"></a> |
+
+**卡通像素**
+
+| 1 品 | 4 品 | 7 品 | 9 品 |
+| --- | --- | --- | --- |
+| <a href="docs/images/grades/pixel-sword-1.png"><img src="docs/images/grades/pixel-sword-1.png" width="88" alt="卡通像素 青玉飞剑 1 品"></a> | <a href="docs/images/grades/pixel-sword-4.png"><img src="docs/images/grades/pixel-sword-4.png" width="88" alt="卡通像素 青玉飞剑 4 品"></a> | <a href="docs/images/grades/pixel-sword-7.png"><img src="docs/images/grades/pixel-sword-7.png" width="88" alt="卡通像素 青玉飞剑 7 品"></a> | <a href="docs/images/grades/pixel-sword-9.png"><img src="docs/images/grades/pixel-sword-9.png" width="88" alt="卡通像素 青玉飞剑 9 品"></a> |
 
 ## 可选：检查透明 PNG
 
@@ -76,4 +93,4 @@ python xiuxian-item-art/scripts/check_icon.py path/to/icon.png
 
 ## 许可
 
-文档与脚本使用 [MIT License](LICENSE)。新增的风格对照图和原道具、功法示例为本仓库新制；原有六张状态示例源自《挂机修仙传》。仅已发布示例按可适用权利随本仓库以 MIT 提供，不包含游戏源码、整套原画或外部参考图。使用外部参考或具体图像模型时，需分别确认其使用许可。
+文档与脚本使用 [MIT License](LICENSE)。风格、品级对照图和原道具、功法示例为本仓库新制；原有六张状态示例源自《挂机修仙传》。仅已发布示例按可适用权利随本仓库以 MIT 提供，不包含游戏源码、整套原画或外部参考图。使用外部参考或具体图像模型时，需分别确认其使用许可。
