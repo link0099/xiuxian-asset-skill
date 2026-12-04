@@ -14,9 +14,13 @@ def main():
     args = parser.parse_args()
     errors = []
     try:
+        with open(args.file, "rb") as handle:
+            header = handle.read(26)
         with Image.open(args.file) as img:
             if img.format != "PNG":
                 errors.append("file is not PNG")
+            elif header[24:26] != bytes((8, 6)):
+                errors.append("expected PNG IHDR with 8-bit RGBA channels")
             if img.size != (128, 128):
                 errors.append(f"expected 128x128; got {img.width}x{img.height}")
             if img.mode != "RGBA":
