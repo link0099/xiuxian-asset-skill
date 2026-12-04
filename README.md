@@ -1,36 +1,35 @@
 # 修仙游戏美术 Skill · Xiuxian Asset Skill
 
-**出一张图容易，做成一套更难。** 这个 Skill 把物品、技能、状态、按钮和背景的画风与交付规格定下来，减少反复写提示词和返工。
+[English](README.en.md) · [免安装试用](docs/try-it.md) · [安装指南](docs/install.md) · [下载 ZIP](https://github.com/link0099/xiuxian-asset-skill/raw/refs/heads/main/downloads/xiuxian-item-art.zip)
 
-[下载 Skill ZIP](https://github.com/link0099/xiuxian-asset-skill/raw/refs/heads/main/downloads/xiuxian-item-art.zip) · [选平台安装](docs/install.md) · [看图样](#图样示例)
+**只写素材名，把物品、Buff、按钮和背景做成同一套游戏美术。** 适合正在做修仙或东方奇幻 RPG 的独立开发者：用风格卡锁定色板、描线和光源；做新素材或升品时，只改该变的细节。
 
-## 装上后能解决什么
+| 手绘 · 引气 | 卡通像素 · 炼丹按钮 | 同一把剑 · 1 品 / 9 品 |
+| --- | --- | --- |
+| <a href="docs/images/status/qi-induction.png"><img src="docs/images/status/qi-induction.png" width="104" alt="手绘 Buff：引气"></a> | <a href="docs/images/style/pixel-alchemy-button-rose.png"><img src="docs/images/style/pixel-alchemy-button-rose.png" width="104" alt="卡通像素炼丹按钮"></a> | <a href="#同一物品的品级对照"><img src="docs/images/grades/hand-sword-1.png" width="82" alt="青玉飞剑 1 品"> <img src="docs/images/grades/hand-sword-9.png" width="82" alt="青玉飞剑 9 品"></a> |
 
-| 遇到的问题 | Skill 怎么帮 |
-| --- | --- |
-| 换个素材就换个画风 | 同一系列沿用色板、描线／像素网格、光源和视角；换物品或升品只改该变的细节。 |
-| 不会写长提示词 | 只给素材名，自动补类型、构图、材质和画幅；有需要再指定风格、1–9 品、底色。 |
-| 图好看但游戏里不好用 | 按用途区分透明图标、状态图、叠字按钮和背景留白。明确说「直接出图」，有图像工具就生成；没有就给可复制提示词。 |
+## 先试，再装
 
-## 三句话上手
+不需要 Git 或 Skills 入口。复制[试用页的一段提示词](docs/try-it.md)，就能让普通聊天模型输出**三件共用画风、可分别复制的素材提示词**。示例让丹药、灵草和青玉飞剑共用一张风格卡，剑的品级变化不需要重定画风。
 
-安装后，可以直接对 Agent 说：
+装好后，可以把同一个需求缩成一句：
 
 ```text
-用 xiuxian-item-art 写凝露草的提示词。
-用同一套卡通像素风做凝露草、青玉飞剑和凝元丹，分别给提示词。
-沿用这套画风，直接出凝露草，透明和白底各一版。
+用 xiuxian-item-art 做凝露草、青玉飞剑（7 品）、凝元丹，统一卡通像素风。
 ```
 
-想更精确就加短参数，如 `青玉飞剑，武器，卡通像素，7品`。不写则默认手绘、3 品、只给提示词。手绘 Buff 默认使用 Wiki 的满幅水墨底；常规图标默认透明。品级影响材质与工艺，不代表游戏数值。见 [品级](xiuxian-item-art/references/quality-grades.md)／[底色与出图](xiuxian-item-art/references/direct-render.md)。
+默认只给提示词。说「直接出图」时才调用现有图像工具；Skill 不自带绘图模型，也不自动改游戏文件。
 
-## 下一次继续同一套风格
+## 不用反复写什么
 
-让 Agent「整理成风格卡」，把**画风、主辅色、线条或像素网格、光源、视角和交付规格**存为项目根目录的 `asset-style.md`，或者在新对话附上这份文件。之后写「沿用风格卡，做 3 品凝元丹」即可。这样复用的是同一份规则，不依赖聊天记忆；模型仍可能有偏差，建议先验收一张，再批量出图。
+| 你想解决的事 | Skill 如何处理 |
+| --- | --- |
+| 同一套图像拼出来像不同游戏 | 共用色板、描线／像素网格、光源和视角；用 [风格卡模板](docs/try-it.md#可复制风格卡) 跨对话复用。 |
+| 画出来好看，缩小后却看不清 | 按素材类型补尺寸、留白与小图检查；区分道具、Buff、按钮叠字区和背景 UI 落区。 |
+| 稀有度差异只能靠换颜色 | [1–9 品](xiuxian-item-art/references/quality-grades.md)用材质、工艺和局部效果区分。 |
+| 想要透明底和纯色底，但两次出图长得不一样 | [直接出图](xiuxian-item-art/references/direct-render.md)复用一张透明母图，再合成纯色版。 |
 
-## 安装
-
-[平台安装指南](docs/install.md)包含 Codex、Claude Code、Claude、ChatGPT、Cursor／Grok Build、GitHub Copilot 和 OpenClaw。没有 Skills 入口也可按[免安装方法](docs/install.md#没有-skills-入口)使用提示词版。
+[分平台安装](docs/install.md)覆盖 Codex、Claude Code、Claude、ChatGPT、Cursor／Grok Build、GitHub Copilot、OpenClaw。没有安装权限也可用免安装试用页。
 
 ## 图样示例
 
@@ -101,3 +100,5 @@ python xiuxian-item-art/scripts/check_icon.py path/to/icon.png
 ## 许可
 
 文档与脚本使用 [MIT License](LICENSE)。风格、品级对照图和原道具、功法示例为本仓库新制；原有六张状态示例源自《挂机修仙传》。仅已发布示例按可适用权利随本仓库以 MIT 提供，不包含游戏源码、整套原画或外部参考图。使用外部参考或具体图像模型时，需分别确认其使用许可。
+
+如果它帮你少花时间统一画风，欢迎点个 Star。
